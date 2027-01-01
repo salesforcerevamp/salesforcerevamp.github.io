@@ -450,7 +450,7 @@
         <div class="footer-bottom">
           <p style="line-height:1.6">${escapeHtml(cws.trademarkNote)}</p>
           <div class="footer-meta-row">
-            <span>&copy; 2023 &ndash; 2026 Salesforce Revamp &middot; v${escapeHtml(cws.version)} (${escapeHtml(cws.size)})</span>
+            <span>&copy; 2023 &ndash; 2027 Salesforce Revamp &middot; v${escapeHtml(cws.version)} (${escapeHtml(cws.size)})</span>
             <span>Local-first Chrome Extension &middot; API Version 68 ready</span>
           </div>
         </div>

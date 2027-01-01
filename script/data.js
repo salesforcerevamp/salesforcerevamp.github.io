@@ -367,7 +367,7 @@
     avatar: './images/sudeer-kamat.png',
     sagaLogo: './images/sfdcsaga-logo.jpg',
     location: 'Bangalore, India',
-    trailheadHighlight: '15x Ranger · 50x Superbadge',
+    trailheadHighlight: '17x Ranger · 60x Superbadge',
     githubUrl: 'https://github.com/SudeerKamat',
     headline: 'Lead Software Engineer, Salesforce Architect & Creator of SFDC SAGA',
     summary:
@@ -375,7 +375,7 @@
     highlights: [
       { value: '8+ yrs', label: 'Salesforce Experience', accent: 'primary' },
       { value: '6x', label: 'Salesforce Certified', accent: 'cyan' },
-      { value: '2x', label: 'Copado Certified', accent: 'violet' },
+      { value: '7x', label: 'Copado Certified', accent: 'violet' },
       { value: '1x', label: 'FSC Accredited Pro', accent: 'emerald' },
     ],
     salesforceCerts: [
@@ -411,7 +411,7 @@
   const TRUST_STATS = [
     { value: '5', label: 'Rating', detail: '30 Chrome Web Store reviews' },
     { value: '6K', label: 'Active Users', detail: 'Admins, devs & QA teams' },
-    { value: '389 KiB', label: 'Extension Size', detail: 'Lightweight · Instant load' },
+    { value: '389 KB', label: 'Extension Size', detail: 'Lightweight · Instant load' },
     { value: 'v1.4.9', label: 'API v68 Ready', detail: 'Updated Dec 27, 2026' },
   ];
 
