@@ -19,7 +19,7 @@
     developerLinkedIn: 'https://www.linkedin.com/in/sudeerkamat/',
     developerTrailhead: 'https://trailblazer.me/id/sudeerkamat',
     developerYouTube: 'https://www.youtube.com/@sfdcsaga',
-    developerBlog: 'https://sfdcsaga.blogspot.com/',
+    developerBlog: 'https://sfdcsagas.blogspot.com/',
     contactEmail: 'salesforcerevamp@gmail.com',
     submitArticleMailto:
       'mailto:salesforcerevamp@gmail.com?subject=Submit%20Article%20for%20Salesforce%20Revamp',
