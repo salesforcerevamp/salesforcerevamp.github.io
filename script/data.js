@@ -96,14 +96,14 @@
     about: {
       title: 'About Sudeer Kamat — Creator of Salesforce Revamp',
       description:
-        'Meet Sudeer Kamat, 6x Salesforce certified developer, Integration Architect, 2x Copado certified specialist, and creator of Salesforce Revamp and SFDC SAGA.',
+        'Meet Sudeer Kamat, 6x Salesforce certified developer, Integration Architect, 7x Copado certified specialist, and creator of Salesforce Revamp and SFDC SAGA.',
     },
   };
 
   const CWS_DETAILS = {
     version: '1.4.9',
     updated: 'December 27, 2026',
-    size: '389 KiB',
+    size: '389 KB',
     language: 'English',
     category: 'Developer Tools',
     rating: '5',
