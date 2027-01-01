@@ -238,6 +238,26 @@ check('QA-10', 'CSS hygiene & sticky compatibility', () => {
   return `CSS balanced (${css.length} bytes), sticky-safe, reduced-motion ready`;
 });
 
+// QA-11: Footer year & About Us profile, projects, and certifications
+check('QA-11', 'Footer 2027 & About creator data', () => {
+  const appJs = readText('script/app.js');
+  assert.ok(appJs.includes('2023 &ndash; 2027'), 'Footer copyright year not updated to 2027');
+  const creator = DATA.ABOUT_CREATOR;
+  assert.ok(creator.avatar.includes('media.licdn.com'), 'Expected LinkedIn photo URL');
+  assert.equal(creator.personalProjects.length, 6, `Expected 6 personal projects, got ${creator.personalProjects.length}`);
+  const projectUrls = creator.personalProjects.map((p) => p.url);
+  assert.ok(projectUrls.some((u) => u.includes('sfdecoded.github.io')), 'Missing SF Decoded URL');
+  assert.ok(projectUrls.some((u) => u.includes('apexforce.netlify.app')), 'Missing ApexForce URL');
+  assert.ok(projectUrls.some((u) => u.includes('queryninja.netlify.app')), 'Missing Query Ninja URL');
+  assert.ok(projectUrls.some((u) => u.includes('csstudio.netlify.app')), 'Missing CSS Studio URL');
+  const totalCerts = creator.certificationGroups.reduce((sum, g) => sum + g.items.length, 0);
+  assert.equal(creator.certificationGroups.length, 11, `Expected 11 certification groups, got ${creator.certificationGroups.length}`);
+  assert.equal(totalCerts, 40, `Expected 40 total certifications across 11 groups, got ${totalCerts}`);
+  assert.ok(creator.channels.some((ch) => ch.id === 'twitter'), 'Missing Twitter channel');
+  assert.ok(creator.channels.some((ch) => ch.id === 'instagram'), 'Missing Instagram channel');
+  return 'Footer 2027, 6 projects, 40 certifications (11 groups), and all social channels verified';
+});
+
 let failed = 0;
 for (const r of results) {
   if (r.status === 'FAIL') failed++;

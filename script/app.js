@@ -1393,6 +1393,40 @@
     `;
   }
 
+  function renderCompanyLogo(key) {
+    if (key === 'salesforce') {
+      return `<svg class="cert-company-logo" viewBox="0 0 64 44" fill="none" aria-hidden="true"><path d="M26.6 7.8c2.6-2.7 6.3-4.4 10.4-4.4 6.1 0 11.4 3.7 13.5 9.1 1.3-.5 2.7-.8 4.2-.8 5.9 0 10.7 4.7 10.7 10.5 0 5.8-4.8 10.5-10.7 10.5-.9 0-1.7-.1-2.5-.3-1.8 4.3-6.1 7.3-11.1 7.3-2.5 0-4.9-.8-6.8-2.1-1.9 2.4-4.9 3.9-8.2 3.9-4.5 0-8.4-2.8-9.8-6.8-.9.2-1.9.3-2.9.3-6.6 0-12-5.2-12-11.6 0-5.1 3.4-9.5 8.1-11.1-.1-.7-.2-1.4-.2-2.1C9.3 13.8 14.3 9 20.5 9c2.2 0 4.3.6 6.1 1.7V7.8Z" fill="#00A1E0"/><text x="33" y="29" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800" letter-spacing="-0.5">sf</text></svg>`;
+    }
+    if (key === 'copado') {
+      return `<svg class="cert-company-logo" viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#0F4C81"/><path d="M29 14.5a10 10 0 1 0 0 15" stroke="#00D4AA" stroke-width="4.5" stroke-linecap="round"/><circle cx="29.5" cy="22" r="3.2" fill="#fff"/></svg>`;
+    }
+    if (key === 'canva') {
+      return `<svg class="cert-company-logo" viewBox="0 0 44 44" fill="none" aria-hidden="true"><defs><linearGradient id="canvaGrad" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#00C4CC"/><stop offset="1" stop-color="#7D2AE8"/></linearGradient></defs><circle cx="22" cy="22" r="22" fill="url(#canvaGrad)"/><text x="22" y="27.5" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800" font-style="italic">C</text></svg>`;
+    }
+    if (key === 'anthropic') {
+      return `<svg class="cert-company-logo" viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#191919"/><path d="M18.6 12h-4.1l-6 20h4.1l1.2-4.3h5.5l1.2 4.3h4.1l-6-20Zm-3.6 12.2 1.6-5.9 1.6 5.9H15ZM26 12h3.9l5.6 20h-4l-5.5-20Z" fill="#D97757"/></svg>`;
+    }
+    if (key === 'udemy') {
+      return `<svg class="cert-company-logo" viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#A435F0"/><path d="m14.5 17 7.5-4.4 7.5 4.4v3.4l-7.5-4.3-7.5 4.3V17Z" fill="#fff"/><path d="M16.5 21.5v5.1c0 3.2 2.4 5.4 5.5 5.4s5.5-2.2 5.5-5.4v-5.1h-3.6v4.9c0 1.4-.8 2.2-1.9 2.2s-1.9-.8-1.9-2.2v-4.9h-3.6Z" fill="#fff"/></svg>`;
+    }
+    if (key === 'gearset') {
+      return `<svg class="cert-company-logo" viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#0B5CAD"/><circle cx="22" cy="22" r="9" stroke="#fff" stroke-width="3.6"/><circle cx="22" cy="22" r="3" fill="#4ADE80"/><path d="M22 9v4M22 31v4M9 22h4M31 22h4" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>`;
+    }
+    if (key === 'apexhours') {
+      return `<svg class="cert-company-logo" viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#FF6B00"/><text x="22" y="27.5" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="800" letter-spacing="-0.6">AH</text></svg>`;
+    }
+    if (key === 'simplilearn') {
+      return `<svg class="cert-company-logo" viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#1D4ED8"/><text x="22" y="27.5" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800">SL</text><rect x="11" y="31.5" width="22" height="3" rx="1.5" fill="#FACC15"/></svg>`;
+    }
+    if (key === 'cisco') {
+      return `<svg class="cert-company-logo" viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#049FD9"/><path d="M10 21v5M14.8 18v8M19.6 15v13M24.4 18v8M29.2 15v13M34 21v5" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/></svg>`;
+    }
+    if (key === 'goi') {
+      return `<svg class="cert-company-logo" viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="14.7" fill="#FF9933"/><rect y="14.7" width="44" height="14.6" fill="#FFFFFF"/><rect y="29.3" width="44" height="14.7" fill="#138808"/><circle cx="22" cy="22" r="5" stroke="#000080" stroke-width="1.8" fill="none"/><circle cx="22" cy="22" r="1.4" fill="#000080"/></svg>`;
+    }
+    return ICONS.award();
+  }
+
   function renderAboutView() {
     const c = DATA.ABOUT_CREATOR;
     const mapPinIcon = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>`;
@@ -1404,10 +1438,16 @@
         trailhead: 'ch-trailhead',
         youtube: 'ch-youtube',
         blog: 'ch-blog',
+        twitter: 'ch-twitter',
+        instagram: 'ch-instagram',
         github: 'ch-github',
       };
       return map[id] || 'ch-linkedin';
     };
+
+    const certGroups = c.certificationGroups || [];
+    const totalCerts = certGroups.reduce((sum, g) => sum + g.items.length, 0);
+    const projects = c.personalProjects || [];
 
     return `
       <div class="page-view about-page">
@@ -1421,7 +1461,7 @@
                 <div class="about-hero-copy">
                   <div class="about-eyebrow-pill">
                     <span class="about-eyebrow-dot" aria-hidden="true"></span>
-                    <span>Creator &middot; Salesforce Revamp &amp; SFDC SAGA</span>
+                    <span>Creator &middot; Salesforce Revamp &amp; Salesforce Saga</span>
                   </div>
 
                   <h1 class="about-name">${escapeHtml(c.name)}</h1>
@@ -1455,12 +1495,14 @@
                     <div class="about-portrait-frame">
                       <img
                         src="${escapeHtml(safeHref(c.avatar))}"
-                        alt="${escapeHtml(c.name)} wearing a Salesforce Trailhead hat"
+                        alt="${escapeHtml(c.name)} profile photo"
                         class="about-portrait-img"
                         width="320"
                         height="320"
                         decoding="async"
+                        referrerpolicy="no-referrer"
                         data-portrait-fallback
+                        data-fallback-src="${escapeHtml(safeHref(c.avatarFallback || './images/sudeer-kamat.png'))}"
                       />
                       <div class="about-initials-fallback" hidden aria-hidden="true">${escapeHtml(c.initials)}</div>
                     </div>
@@ -1468,16 +1510,16 @@
                     <div class="about-float-chip about-float-top" aria-hidden="true">
                       <span class="about-float-icon about-float-icon-cyan">${ICONS.award()}</span>
                       <span>
-                        <strong>6x Certified</strong>
-                        <small>Salesforce Architect</small>
+                        <strong>${totalCerts} Credentials</strong>
+                        <small>SF &middot; Copado &middot; AI &middot; More</small>
                       </span>
                     </div>
 
                     <div class="about-float-chip about-float-bottom-left" aria-hidden="true">
                       <span class="about-float-icon about-float-icon-violet">${ICONS.sparkles()}</span>
                       <span>
-                        <strong>Lead Engineer</strong>
-                        <small>8+ yrs Ecosystem</small>
+                        <strong>Lead Consultant/Manager</strong>
+                        <small>ITC Infotech &middot; 11+ yrs</small>
                       </span>
                     </div>
 
@@ -1507,100 +1549,160 @@
               .join('')}
           </div>
 
-          <div class="about-bento reveal">
-            <div class="about-certs-col">
-              ${renderTiltCard(
-                `
-                <div class="about-certs-panel-inner">
-                  <div class="about-panel-head">
-                    <div class="about-panel-title-wrap">
-                      <span class="about-panel-icon about-panel-icon-blue">${ICONS.award()}</span>
-                      <div>
-                        <h2 class="about-panel-title">Salesforce Certifications</h2>
-                        <p class="about-panel-sub">Verified architecture, development &amp; platform expertise</p>
-                      </div>
-                    </div>
-                    <span class="about-count-badge">${c.salesforceCerts.length} credentials</span>
-                  </div>
-                  <ul class="about-cert-grid">
-                    ${c.salesforceCerts
-                      .map(
-                        (cert, idx) => `
-                          <li class="about-cert-tile">
-                            <span class="about-cert-num">0${idx + 1}</span>
-                            <span class="about-cert-name">${escapeHtml(cert)}</span>
-                          </li>
-                        `
-                      )
-                      .join('')}
-                  </ul>
-                  <div class="about-trailblazer-bar" aria-label="Trailblazer and open-source snapshot">
-                    <div class="about-tb-item">
-                      <strong>15x Ranger</strong>
-                      <span>Trailhead Rank</span>
-                    </div>
-                    <div class="about-tb-item">
-                      <strong>50x</strong>
-                      <span>Superbadges Earned</span>
-                    </div>
-                    <div class="about-tb-item">
-                      <strong>43+ Repos</strong>
-                      <span>Open-Source GitHub</span>
-                    </div>
+          <!-- Portfolio Snapshot & Focus -->
+          <div class="about-portfolio-grid reveal">
+            <div class="info-panel about-glass-panel">
+              <div class="about-panel-head about-panel-head-compact">
+                <div class="about-panel-title-wrap">
+                  <span class="about-panel-icon about-panel-icon-blue">${ICONS.sparkles()}</span>
+                  <div>
+                    <h2 class="about-panel-title">My Portfolio &amp; Journey</h2>
+                    <p class="about-panel-sub">From .NET Developer to self-taught Salesforce Lead Consultant/Manager</p>
                   </div>
                 </div>
-                `,
-                'info-panel about-glass-panel'
-              )}
+              </div>
+              <ul class="about-portfolio-list">
+                ${(c.portfolioPoints || [])
+                  .map(
+                    (pt) => `
+                      <li class="about-portfolio-item">
+                        <span class="about-portfolio-arrow" aria-hidden="true">&rarr;</span>
+                        <span>${escapeHtml(pt)}</span>
+                      </li>
+                    `
+                  )
+                  .join('')}
+              </ul>
+              <p class="about-story-note">
+                <strong>What most people don&rsquo;t know?</strong> I started as a .NET Developer and taught myself Salesforce &mdash; letting me perfect what I do and share practical advice so others can too.
+              </p>
             </div>
 
-            <div class="about-side-col">
-              ${renderTiltCard(
-                `
-                <div class="about-panel-head about-panel-head-compact">
-                  <div class="about-panel-title-wrap">
-                    <span class="about-panel-icon about-panel-icon-emerald">${ICONS.shieldCheck()}</span>
-                    <h2 class="about-panel-title">Copado &amp; Accredited</h2>
-                  </div>
-                </div>
-                <ul class="about-eco-list">
-                  ${c.ecosystemCerts
-                    .map(
-                      (cert) => `
-                        <li class="about-eco-item">
-                          <span class="about-eco-check" aria-hidden="true">${ICONS.check()}</span>
-                          <span>${escapeHtml(cert)}</span>
-                        </li>
-                      `
-                    )
-                    .join('')}
-                </ul>
-                `,
-                'info-panel about-glass-panel'
-              )}
-
-              ${renderTiltCard(
-                `
-                <div class="about-panel-head about-panel-head-compact">
-                  <div class="about-panel-title-wrap">
-                    <span class="about-panel-icon about-panel-icon-violet">${codeIcon}</span>
+            <div class="info-panel about-glass-panel">
+              <div class="about-panel-head about-panel-head-compact">
+                <div class="about-panel-title-wrap">
+                  <span class="about-panel-icon about-panel-icon-violet">${codeIcon}</span>
+                  <div>
                     <h2 class="about-panel-title">Core Technical Focus</h2>
+                    <p class="about-panel-sub">Product engineering, integrations &amp; DevOps</p>
                   </div>
                 </div>
-                <div class="about-focus-chips">
-                  ${c.focusAreas
-                    .map(
-                      (area, idx) => `
-                        <span class="about-focus-chip" style="--chip-delay:${idx * 50}ms">${escapeHtml(area)}</span>
-                      `
-                    )
-                    .join('')}
+              </div>
+              <div class="about-focus-chips">
+                ${c.focusAreas
+                  .map(
+                    (area, idx) => `
+                      <span class="about-focus-chip" style="--chip-delay:${idx * 50}ms">${escapeHtml(area)}</span>
+                    `
+                  )
+                  .join('')}
+              </div>
+              <div class="about-trailblazer-bar" style="margin-top:1.25rem" aria-label="Trailblazer and creator milestones">
+                <div class="about-tb-item">
+                  <strong>17x Ranger</strong>
+                  <span>1700+ Trailhead Badges</span>
                 </div>
-                `,
-                'info-panel about-glass-panel'
-              )}
+                <div class="about-tb-item">
+                  <strong>60x</strong>
+                  <span>Superbadges Earned</span>
+                </div>
+                <div class="about-tb-item">
+                  <strong>21K+</strong>
+                  <span>Community Followers</span>
+                </div>
+              </div>
             </div>
           </div>
+
+          <!-- Personal Projects Section -->
+          <section class="about-section-block reveal" aria-labelledby="personal-projects-heading">
+            <div class="about-section-head">
+              <div>
+                <p class="section-eyebrow">Side Projects &amp; Tools</p>
+                <h2 id="personal-projects-heading" class="about-section-title">Personal Projects</h2>
+                <p class="about-section-sub">Browser extensions, developer utilities, learning hubs, and creative apps built for the community.</p>
+              </div>
+              <span class="about-count-badge">${projects.length} projects</span>
+            </div>
+
+            <div class="about-projects-grid">
+              ${projects
+                .map(
+                  (proj) => `
+                    <a
+                      href="${escapeHtml(safeHref(proj.url))}"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="about-project-card about-project-${escapeHtml(proj.accent || 'blue')}"
+                    >
+                      <div class="about-project-top">
+                        <span class="about-project-category">${escapeHtml(proj.category)}</span>
+                        <span class="about-project-arrow" aria-hidden="true">${ICONS.arrowUpRight()}</span>
+                      </div>
+                      <h3 class="about-project-name">${escapeHtml(proj.name)}</h3>
+                      <p class="about-project-desc">${escapeHtml(proj.description)}</p>
+                      <span class="about-project-cta">${escapeHtml(proj.cta || 'Visit Project')} ${ICONS.arrowRight()}</span>
+                    </a>
+                  `
+                )
+                .join('')}
+            </div>
+          </section>
+
+          <!-- Certifications Section -->
+          <section class="about-section-block reveal" aria-labelledby="certifications-heading">
+            <div class="about-section-head">
+              <div>
+                <p class="section-eyebrow">Verified Credentials</p>
+                <h2 id="certifications-heading" class="about-section-title">Certifications</h2>
+                <p class="about-section-sub">${totalCerts} credentials across ${certGroups.length} issuers including Salesforce, Copado, Anthropic, Canva, Gearset, Apex Hours, Simplilearn, Cisco, Government of India, and Udemy.</p>
+              </div>
+              <a
+                href="${escapeHtml(safeHref(c.certificationsUrl || DATA.SITE_LINKS.developerLinkedIn))}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="m3-btn btn-secondary about-cta-btn"
+              >
+                View on LinkedIn ${ICONS.arrowUpRight()}
+              </a>
+            </div>
+
+            <div class="about-cert-groups-grid">
+              ${certGroups
+                .map(
+                  (group) => `
+                    <article class="info-panel about-glass-panel about-cert-group-card${group.fullWidth ? ' about-cert-group-full' : ''}">
+                      <div class="about-cert-group-head">
+                        <div class="about-company-logo-box" aria-hidden="true">
+                          ${renderCompanyLogo(group.logoKey)}
+                        </div>
+                        <div class="min-w-0" style="flex:1">
+                          <div class="about-cert-group-title-row">
+                            <h3 class="about-panel-title">${escapeHtml(group.title)}</h3>
+                            <span class="about-count-badge">${group.items.length}</span>
+                          </div>
+                          <p class="about-panel-sub">${escapeHtml(group.subtitle)}</p>
+                        </div>
+                      </div>
+                      <ul class="about-cert-group-list${group.fullWidth ? ' about-cert-group-list-2col' : ''}">
+                        ${group.items
+                          .map((entry) => {
+                            const certTitle = typeof entry === 'string' ? entry : entry.title;
+                            return `
+                              <li class="about-eco-item">
+                                <span class="about-eco-check about-check-${escapeHtml(group.tone || 'blue')}" aria-hidden="true">${ICONS.check()}</span>
+                                <span>${escapeHtml(certTitle)}</span>
+                              </li>
+                            `;
+                          })
+                          .join('')}
+                      </ul>
+                    </article>
+                  `
+                )
+                .join('')}
+            </div>
+          </section>
 
           <div class="reveal">
             <div class="about-saga-card">
@@ -1617,7 +1719,7 @@
                     />
                   </div>
                   <div class="about-saga-copy">
-                    <p class="about-saga-eyebrow">Community &amp; Learning &middot; SFDC SAGA</p>
+                    <p class="about-saga-eyebrow">Community &amp; Learning &middot; Salesforce Saga</p>
                     <h2 class="about-saga-title">Connect with Sudeer &amp; SFDC SAGA</h2>
                     <p class="about-saga-desc">
                       Tutorials, Apex &amp; LWC walkthroughs, release highlights, open-source experiments, and everyday productivity tips across the Salesforce ecosystem.
@@ -1629,7 +1731,7 @@
                 </a>
               </div>
 
-              <div class="about-channels-grid">
+              <div class="about-channels-grid about-channels-grid-7">
                 ${c.channels
                   .map(
                     (ch) => `
@@ -2426,12 +2528,18 @@
     true
   );
 
-  /* Non-inline image fallback for creator portrait */
+  /* Non-inline image fallback for creator portrait (LinkedIn -> local bundled photo -> initials) */
   document.addEventListener(
     'error',
     (e) => {
       const target = e.target;
       if (!(target instanceof HTMLImageElement) || !target.hasAttribute('data-portrait-fallback')) return;
+      const fallbackSrc = target.getAttribute('data-fallback-src');
+      if (fallbackSrc && !target.dataset.triedFallback) {
+        target.dataset.triedFallback = '1';
+        target.src = fallbackSrc;
+        return;
+      }
       target.hidden = true;
       const fallback = target.parentElement && target.parentElement.querySelector('.about-initials-fallback');
       if (fallback instanceof HTMLElement) fallback.hidden = false;

@@ -1,6 +1,0 @@
-{
-  "name": "Salesforce Revamp",
-  "description": "Google Antigravity and Material You redesign of Salesforce Revamp — a productivity Chrome extension for Salesforce admins and developers with floating physics interface, 3D Noto emojis, and parallax scrolling.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
