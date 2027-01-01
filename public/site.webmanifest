@@ -1,0 +1,16 @@
+{
+  "name": "Salesforce Revamp",
+  "short_name": "SF Revamp",
+  "description": "Free, local-first Chrome extension for Salesforce admins, developers, and QA teams.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f8ff",
+  "theme_color": "#0f62d8",
+  "icons": [
+    {
+      "src": "./images/aistudio/revamp_logo_clean_colors_shadows_1600_1141__1__7eb1ae72.png",
+      "sizes": "1600x1141",
+      "type": "image/png"
+    }
+  ]
+}
